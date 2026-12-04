@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Formats</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: rgb(24, 159, 22);
+            width: 250px;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        .card img {
+            width: 220px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            color: darkblue;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.5;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Image Formats and Their Uses</h1>
+
+    <div class="container">
+
+        <!-- PNG CARD -->
+        <div class="card">
+            <h2>PNG</h2>
+
+            <img src="photos.png"
+                 alt="PNG Photo">
+
+            <h3>Portable Network Graphics</h3>
+
+            <p>
+                PNG is an image format that supports
+                transparent backgrounds and high quality.
+            </p>
+
+            <p><b>Uses:</b> Logos, icons and transparent images.</p>
+
+            <button>Read More</button>
+        </div>
+
+
+        <!-- JPG CARD -->
+        <div class="card">
+            <h2>JPG</h2>
+
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fm=jpg"
+                 alt="JPG Photo">
+
+            <h3>Joint Photographic Experts Group</h3>
+
+            <p>
+                JPG is a popular image format used
+                for photographs with smaller file sizes.
+            </p>
+
+            <p><b>Uses:</b> Nature photos, portraits and websites.</p>
+
+            <button>Read More</button>
+        </div>
+
+
+        <!-- AVIF CARD -->
+        <div class="card">
+            <h2>AVIF</h2>
+
+            <img src="pp.avif"
+                 alt="AVIF Photo">
+
+            <h3>AV1 Image File Format</h3>
+
+            <p>
+                AVIF provides high image quality
+                with a smaller file size.
+            </p>
+
+            <p><b>Uses:</b> Website images and web applications.</p>
+
+            <button>Read More</button>
+        </div>
+
+
+        <!-- SVG CARD -->
+        <div class="card">
+            <h2>SVG</h2>
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Bitmap_VS_SVG.svg"
+                 alt="SVG Vector Image">
+
+            <h3>Scalable Vector Graphics</h3>
+
+            <p>
+                SVG is a vector image format that
+                can be resized without losing quality.
+            </p>
+
+            <p><b>Uses:</b> Logos, icons and illustrations.</p>
+
+            <button>Read More</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

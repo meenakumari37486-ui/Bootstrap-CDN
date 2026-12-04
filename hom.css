@@ -1,0 +1,425 @@
+/* COMMON CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f1f5fb;
+    color: #19294d;
+}
+
+.main {
+    width: 90%;
+    margin: auto;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #19294f;
+    color: white;
+    padding: 20px;
+}
+
+.logo {
+    display: inline-block;
+    background: #ffffff;
+    color: #19294f;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    text-align: center;
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.logo h2 {
+    font-size: 1.3rem;
+}
+
+.clg-name {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 12px;
+}
+
+.clg-name h1 {
+    font-size: 1.4rem;
+    letter-spacing: 2px;
+}
+
+.clg-name p {
+    color: #f6c46a;
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+}
+
+.navbar {
+    float: right;
+    margin-top: 15px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #f6c46a;
+}
+
+
+/* SECTION 1 */
+
+.sec1 {
+    background: linear-gradient(
+        120deg,
+        #d8efff,
+        #b8dcf7
+    );
+
+    padding: 65px 35px;
+    border-radius: 0 0 25px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 380px;
+}
+
+.welcome {
+    max-width: 650px;
+}
+
+.tag {
+    background-color: #c0e4ff;
+    color: #164c83;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin: 25px 0;
+    line-height: 1.2;
+    color: #19294f;
+}
+
+.title span {
+    color: #2464a8;
+}
+
+.para {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    color: #405477;
+}
+
+.icon {
+    font-size: 9rem;
+    filter: drop-shadow(5px 10px 8px #809ab5);
+}
+
+
+/* BUTTONS */
+
+.btn {
+    background-color: #19294f;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #315e9b;
+    transform: translateY(-4px);
+}
+
+.btn2 {
+    background-color: white;
+    color: #19294f;
+    padding: 12px 25px;
+    border: 2px solid #19294f;
+    border-radius: 10px;
+    font-size: 1rem;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background-color: #19294f;
+    color: white;
+}
+
+
+/* SECTION 2 */
+
+.sec2 {
+    background-color: #e6e8ed;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.tag2 {
+    display: inline-block;
+    background-color: #d5dce9;
+    color: #19294f;
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.heading {
+    font-size: 2rem;
+    color: #19294f;
+    margin: 20px 0;
+    font-weight: 700;
+}
+
+.description {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 1rem;
+    color: #555f73;
+}
+
+.course-title {
+    font-size: 1.8rem;
+    margin-top: 40px;
+    margin-bottom: 25px;
+    color: #19294f;
+}
+
+
+/* COURSE CARDS */
+
+.course {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.card {
+    background-color: white;
+    width: 210px;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #19294f15;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px #19294f30;
+}
+
+.card h2 {
+    font-size: 2.5rem;
+}
+
+.card h3 {
+    color: #24558d;
+    font-size: 1.4rem;
+    margin: 10px;
+}
+
+.card p {
+    font-size: 0.85rem;
+    color: #777;
+    line-height: 1.5;
+}
+
+
+/* TRAINING SECTION */
+
+.sec3 {
+    background: linear-gradient(
+        120deg,
+        #f0f5ff,
+        #dce9ff
+    );
+
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.skills span {
+    background-color: white;
+    color: #24558d;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 5px 15px #19294f15;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background-color: #19294f;
+    color: white;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background-color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.contact p {
+    color: #505d75;
+    font-size: 0.95rem;
+    line-height: 2;
+    margin: 10px auto;
+    max-width: 850px;
+}
+
+.contact .btn {
+    margin-top: 20px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: #19294f;
+    color: white;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-logo h2 {
+    color: #f6c46a;
+    letter-spacing: 2px;
+}
+
+.footer-logo p {
+    font-size: 0.8rem;
+}
+
+.person h3 {
+    color: #f6c46a;
+    margin-bottom: 10px;
+}
+
+.person p {
+    font-size: 0.95rem;
+}
+
+.footer-text {
+    border-top: 1px solid #506080;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 0.8rem;
+    color: #d9e3f4;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        float: none;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .navbar a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .sec1 {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 15px;
+    }
+
+    .title {
+        font-size: 2.3rem;
+    }
+
+    .icon {
+        font-size: 6rem;
+        margin-top: 25px;
+    }
+
+    .course {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 400px) {
+
+    .clg-name h1 {
+        font-size: 1.1rem;
+    }
+
+    .clg-name p {
+        font-size: 0.6rem;
+    }
+
+    .btn,
+    .btn2 {
+        display: block;
+        width: 85%;
+        margin: 12px auto;
+    }
+
+    .heading {
+        font-size: 1.5rem;
+    }
+}

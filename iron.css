@@ -1,0 +1,54 @@
+.btn1{
+      width: 200px;
+      height: 50px;
+      font-size: 16px;
+      padding: 10px;
+      border: 3px solid rgb(77, 18, 18);
+      border-radius: 8px;
+      background-color: rgb(45, 242, 209);
+      color: rgb(215, 10, 10);
+     
+}
+.btn2 {
+    width: 9.375rem;
+    height: 2.8125rem;
+    font-size: 1rem;
+    padding: 0.625rem;
+    border: 0.125rem solid #21e26b;
+    border-radius: 0.5rem;
+    background-color: #f3035b;
+    color: black;
+}
+  
+.btn3 {
+    width: 10%;
+    font-size: 100%;
+    padding: 2%;
+    border-radius: 5%;
+    background-color: #6f00ff;
+    color: rgb(213, 51, 11);
+    border:50% solid #03f703;
+   
+}
+.btn4 {
+    width: 12vw;
+    height: 4vw;
+    font-size: 1vw;
+    padding: 0.5vw;
+    border: 0.15vw solid rgb(81, 95, 39);
+    border-radius: 0.5vw;
+    background-color: #77afb7;
+    color: white;
+   
+}
+.btn5 {
+    width: 25vh;
+    height: 7vh;
+    font-size: 2vh;
+    padding: 1vh;
+    border: 0.3vh solid #ff00d9;
+    border-radius: 1vh;
+    background-color: #1500ff;
+    color: rgb(2, 0, 0);
+
+}
