@@ -15,6 +15,10 @@
 - User can reset the password with email
 - This page helps user to login again
 - Simple and easy to use
+
+This project is a simple and responsive Signin, Signup and Reset Password web application created using HTML, CSS and Bootstrap. It contains a clean login page for existing users, a signup page for new users to create an account, and a reset password page to recover a forgotten password. The design is user-friendly, mobile-friendly and easy to use, and it is made as a practice project to learn Bootstrap, forms and front-end web development.
+
+
 - screenshot
 - <img width="1920" height="1080" alt="Screenshot 2026-12-22 121004" src="https://github.com/user-attachments/assets/4786f99c-181b-4fe4-ad0f-c4e58aa44e2d" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-22 121029" src="https://github.com/user-attachments/assets/183595b9-2a71-4338-a471-b84bc7b092b8" />
