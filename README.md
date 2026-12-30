@@ -39,4 +39,4 @@ I used the CDN link directly in my HTML file.
 - Bootstrap CSS and JS work with CDN link
 - Good for college project and practice
 - <img width="1920" height="1080" alt="Screenshot 2026-12-22 115158" src="https://github.com/user-attachments/assets/e720a0c6-28bb-4793-8ce4-8edf4a7921dc" />
-link [ http://127.0.0.1:5500/Bootstrap.CDN/index.html]
+link [ https://lambent-snickerdoodle-3a6883.netlify.app/]
